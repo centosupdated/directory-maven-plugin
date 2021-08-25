@@ -1,6 +1,6 @@
 Name:       directory-maven-plugin
 Version:    0.3.1
-Release:    2%{?dist}
+Release:    1%{?dist}
 Summary:    Establish locations for files in multi-module builds
 
 License:    ASL 2.0
@@ -9,7 +9,6 @@ URL:        https://github.com/jdcasey/directory-maven-plugin
 Source0:    https://github.com/jdcasey/directory-maven-plugin/archive/directory-maven-plugin-0.3.1.tar.gz
 
 BuildArch:  noarch
-ExclusiveArch: x86_64
 
 BuildRequires:  maven-local
 BuildRequires:  mvn(org.apache.maven:maven-core)
@@ -52,8 +51,5 @@ Summary:  Javadoc for %{name}
 %doc README.md
 
 %changelog
-* Thu Mar 04 2021 Alex Macdonald <almacdon@redhat.com> - 0.3.1-2
-- Add ExclusiveArch: x86_64
-
 * Mon Oct 15 2018 Salman Siddiqui <sasiddiq@redhat.com> - 0.3.1-1
 - Initial packaging
